@@ -2,9 +2,11 @@
 
 Emissions of greenhouse gases and air pollutants from RCMIP, for use in climate models.
 
-This repository is a feedstock containing code that turns upstream data into books on the
-[bookshelf](https://github.com/climate-resource/bookshelf).
+This repository is a feedstock that turns upstream data into books on the
+[Bookshelf](https://github.com/climate-resource/bookshelf).
+`bookshelf.yaml` is the recipe and `build.py` builds one version of it.
 
+<<<<<<< before updating
 The two key files for a bookshelf feedstock are:
 
 - `bookshelf.yaml` is the recipe declaring the metadata, versions and required versions.
@@ -41,3 +43,7 @@ otherwise the build works locally but every record job fails in CI.
 
 Everything else about this feedstock lives in the README of
 [copier-bookshelf-dataset](https://github.com/climate-resource/copier-bookshelf-dataset).
+=======
+Building, previewing and publishing are documented in
+[copier-bookshelf-dataset](https://github.com/climate-resource/copier-bookshelf-dataset#working-on-a-feedstock).
+>>>>>>> after updating

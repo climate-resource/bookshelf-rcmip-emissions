@@ -3,9 +3,9 @@ name = "bookshelf-rcmip-emissions"
 version = "0.1.2a1"
 description = "Emissions of greenhouse gases and air pollutants from RCMIP, for use in climate models."
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.13"
 dependencies = [
-    "bookshelf[publish]==1.0.0",
+    "bookshelf[publish]>=1.3,<2",
     "pandas>=2.2",
     "scmdata>=0.16.1",
 ]

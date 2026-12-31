@@ -15,10 +15,14 @@ volume:
 defaults:
   title: "RCMIP Emissions"
   description: "Emissions of greenhouse gases and air pollutants from RCMIP, for use in climate models."
+<<<<<<< before updating
   publisher: RCMIP
   publisher_url: https://www.rcmip.org
   homepage_url: https://www.rcmip.org
   repository_url: https://github.com/climate-resource/bookshelf-rcmip-emissions
+=======
+  publisher: Climate Resource
+>>>>>>> after updating
   visibility: public
   authors:
     - name: "Zebedee Nicholls"
@@ -30,7 +34,7 @@ defaults:
 build:
   notebook: build.py
 
-# One entry per upstream version. `bookshelf record --version` picks one.
+# One entry per upstream version. `bookshelf record --book` picks one.
 books:
   - version: "v5.1.0"
     license: MIT
